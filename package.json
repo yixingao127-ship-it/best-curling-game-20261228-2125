@@ -1,0 +1,9 @@
+{
+  "name": "frostline-curling",
+  "private": true,
+  "scripts": {
+    "serve": "node serve.ts",
+    "test": "node test/curling.test.mjs"
+  },
+  "type": "module"
+}

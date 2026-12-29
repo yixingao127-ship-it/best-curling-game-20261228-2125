@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.png", "query": "?shot=play&seed=42" },
+  { "name": "2-aim.png", "query": "?shot=aim&seed=42" },
+  { "name": "3-replay.png", "query": "?shot=replay&seed=42" },
+  { "name": "4-compare.png", "query": "?shot=compare&seed=42" }
+]
